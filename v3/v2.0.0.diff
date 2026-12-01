@@ -23,9 +23,11 @@ CHANGES:
 + Drillbit map is now Fall themed! [X]
 + Completely rewrote the game
 + Performance fixes [X]
++ Teleporter Senders now darken when no valid receiver can be found on your base. [X]
 + Changed the tree models on the map to use less parts. [X]
 + Lighting slightly modified so the game is brighter. [X]
 + Revamped entire UI
++ All model orientations are now fixed (every model faces the same way) [X]
 + Each item has an image icon now (no longer viewports) [X]
 + On PC and Console, you can now remap your keybinds to whatever you'd like
     + Miner's Haven players will have the option to use Miner's Haven keybinds
