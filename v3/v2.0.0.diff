@@ -35,15 +35,6 @@ CHANGES:
 + Moved Leaderboards to the center of the map [X]
 + Removed all boxes in the game, replaced with 'Regular', 'Unreal', and 'Magnificent'. All 3 can be found by opening crates around the map and rebirthing.
 
-+ Rebirth prices have been DRASTICALLY decreased at lower lives. While the original prices were possible, these changes accomodate a younger player base learning the early game. All other Rebirth prices will remain the same. [X]
-! Life 1 - 100k
-! Life 2 - 25M
-! Life 3 - 50B
-! Life 4 - 100T
-! Life 5 - 25qd
-! Life 6 - 25Qn
-! Life 7 - 250Qn
-
 + Increased the amount of Robux earned per submission from 1,000 Robux to 5,000 Robux. [X]
 + 'Tropical Cell Furnace' has been converted to 'Hoarded Treasure' upgrader [X]
 + 3 new trophies depending on which device you play on (you can earn all 3 by playing Drillbit on all devices [pc, console, phone]) [X]
@@ -71,5 +62,41 @@ PREMIUM ITEMS:
 + Added Global Gifting to the game [X]
 + Plot Customizer, Plot Colorizer, and Plot Radio have been combined into one gamepass
   + Anyone that owned any of the 3 will be able to customize their base however
+
+BALANCE CHANGES:
++ Rebirth prices have been DRASTICALLY decreased at lower lives. While the original prices were possible, these changes accomodate a younger player base learning the early game. All other Rebirth prices will remain the same. [X]
+! Life 1 - 100k
+! Life 2 - 25M
+! Life 3 - 50B
+! Life 4 - 100T
+! Life 5 - 25qd
+! Life 6 - 25Qn
+! Life 7 - 250Qn
+
++ Iron Dropper: Drop interval reduced from 1.5 to 0.5 seconds.
+- Iron Dropper: Ore value reduced from $25 to $20.
+- Nature’s Touch: Base multiplier reduced from 10× to 7×; Sparkles multiplier reduced from 20× to 14×.
+- Firecrystal Dropper: Ore value reduced from $420,000 to $20,000.
++ Kunzite Dropper: Drop interval reduced from 2.2 to 2 seconds.
+- Kunzite Dropper: Ore value reduced from $4.5 million to $500,000.
+- Unobtainium Dropper: Drop interval increased from 0.8 to 1 second.
++ Gunium Dropper: Ore value increased from $5 to $1,000.
+- Gold Dropper: Drop interval increased from 1.4 to 1.5 seconds.
++ Silver Dropper: Ore value increased from $8 to $12.
+- Silver Dropper: Drop interval increased from 0.8 to 1 second.
++ Bling Dropper: Ore value increased from $10,000 to $50,000.
+- Bling Dropper: Drop interval increased from 1.8 to 2 seconds.
++ Bling Upgrader: Additive upgrade increased from $5,000 to $10,000.
++ Ore Flamethrower: Additive upgrade increased from $10,000 to $20,000.
+- Oil Well: Now explodes and destroys burning ore, regardless of value.
+
+  Prismatic Upgrader:
++ Red: Multiplier increased from 3.5× to 4×.
++ Orange: Still adds $1 million first; following multiplier increased from 2× to 2.5×.
++ Yellow: Additive upgrade increased from $1 million to $5 million.
++ Green: Multiplier increased from 1.5× to 2×.
++ Blue: Multiplier increased from 2.5× to 3×.
++ Purple: Multiplier increased from 3× to 3.5×.
+  Neutral or missing color: Ore remains set to $1.
 
 
