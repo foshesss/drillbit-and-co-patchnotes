@@ -1,0 +1,16 @@
+v2.0.1 - release fixes + suggestions
+
+Balance Changes:
+- Clockwork multiplier nerfed from 4x -> 2x
+- Autumn Twister nerfed from 4x -> 2.75x
+
+Changes:
++ Added a text label on PC in Build Mode to communicate advanced actions
++ You can no longer skip rare rolls (if you unlock something rare, it'll show the full animation)
++ Added 3 more Tobu songs to the game
+
+Bug Fixes:
++ Fixed console players accidentally selected items they weren't looking at
++ Rebirths are now seeded, meaning you cannot rejoin to get a new rebirth item
++ Ore Slump's conveyor now works
++ Clockwork upgrader works now
