@@ -10,6 +10,7 @@ Changes:
 + Changed '+1 Rebirth Item' to '+1 Rebirth Slot' to hopefully mitigate confusion in the shop.
 + Tweaked the map in preparation for the Winter Update.
 + Index is now visible on your plot (will be available with time).
++ Build Mode now scales up a lot bigger on bigger screens.
 
 Bug Fixes:
 + Added [MVP] tag to chat.
