@@ -5,9 +5,9 @@ Balance Changes:
 + Magnificent Crate has been buffed from 1% chance to 5% chance per rebirth.
 
 Changes:
++ Added Layouts and base sharing to the game. Enjoy.
 + Added a new setting to prevent auto exiting placement when you run out of an item.
 + Changed '+1 Rebirth Item' to '+1 Rebirth Slot' to hopefully mitigate confusion in the shop.
-+ Cash/sec is an average over the last 10 seconds now, as opposed to last second.
 + Tweaked the map in preparation for the Winter Update.
 + Index is now visible on your plot (will be available with time).
 
@@ -18,3 +18,6 @@ Bug Fixes:
 + Cupcake upgrader is now available for all players that play until the next big update.
 + Hoarded Treasure is now given to private server owners (you need to join your private server to claim).
 + Auto-rejoin now bypasses the play button, so you will stay playing.
+
+Pushed to next update:
++ Cash/sec is an average over the last 10 seconds now, as opposed to last second.
