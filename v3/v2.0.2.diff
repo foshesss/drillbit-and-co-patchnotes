@@ -3,6 +3,7 @@ v2.0.2 - layouts + more bug fixes
 Balance Changes:
 - Renewable Upgrader nerfed from 10x -> 5x for regular ore. 5x -> 2.5x for cloned ore.
 + Magnificent Crate has been buffed from 1% chance to 5% chance per rebirth.
++ Rebirth Cooldown reduced to 20 seconds from 60 seconds.
 
 Changes:
 + Added Layouts and base sharing to the game. Enjoy.
