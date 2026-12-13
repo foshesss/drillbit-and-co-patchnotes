@@ -1,1 +1,18 @@
+v2.0.2 - layouts + more bug fixes
 
+Balance Changes:
+- Renewable Upgrader nerfed from 10x -> 5x for regular ore. 5x -> 2.5x for cloned ore.
++ Magnificent Crate has been buffed from 1% chance to 5% chance per rebirth.
+
+Changes:
++ Added a new setting to prevent auto exiting placement when you run out of an item.
++ Changed '+1 Rebirth Item' to '+1 Rebirth Slot' to hopefully mitigate confusion in the shop.
++ Cash/sec is an average over the last 10 seconds now, as opposed to last second.
+
+Bug Fixes:
++ Added [MVP] tag to chat.
++ Made the color of a player's name red inside of the playerlist.
++ Username color now changes with your plot color.
++ Cupcake upgrader is now available for all players that play until the next big update.
++ Hoarded Treasure is now given to private server owners (you need to join your private server to claim).
++ Auto-rejoin now bypasses the play button, so you will stay playing.
