@@ -8,6 +8,8 @@ Changes:
 + Added a new setting to prevent auto exiting placement when you run out of an item.
 + Changed '+1 Rebirth Item' to '+1 Rebirth Slot' to hopefully mitigate confusion in the shop.
 + Cash/sec is an average over the last 10 seconds now, as opposed to last second.
++ Tweaked the map in preparation for the Winter Update.
++ Index is now visible on your plot (will be available with time).
 
 Bug Fixes:
 + Added [MVP] tag to chat.
