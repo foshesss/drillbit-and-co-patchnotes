@@ -1,0 +1,14 @@
+v2.0.5 - pls donate
+
+Balance Changes:
+- Nerfed Colossal Stone Dropper value from 250B -> 250M
+
+Changes:
++ Added a board in the center of the map so you can see all global events in the game.
++ Added Ore Limit on HUD.
++ Revamped Box UI to show rates, price, and
+
+Bug Fixes:
++ Fixed a visual bug where cloned ore did not lose their effects after going through the Ore Sapper. X
++ Fixed a part not changing with your base color on the X-Bow model. X
++ Fixed consistency when referring to crystals throughout UI (some UI called it uC, others called it 'c', others called it 'C') X
