@@ -1,12 +1,12 @@
 v2.0.5 - pls donate
 
 Balance Changes:
-- Nerfed Colossal Stone Dropper value from 250B -> 250M
+- Nerfed Colossal Stone Dropper value from 250B -> 250M X
 
 Changes:
 + Added a board in the center of the map so you can see all global events in the game.
 + Added Ore Limit on HUD.
-+ Revamped Box UI to show rates, price, and
++ Revamped Box UI to show rates, price, name. Also fixed clipping.
 
 Bug Fixes:
 + Fixed a visual bug where cloned ore did not lose their effects after going through the Ore Sapper. X
