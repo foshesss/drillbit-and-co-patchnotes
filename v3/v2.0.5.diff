@@ -6,8 +6,7 @@ Balance Changes:
 
 Changes:
 + Added a board in the center of the map so you can see all global events in the game. X
-+ Added Ore Limit on HUD.
-+ Revamped Box UI to show rates, price, name. Also fixed clipping.
++ Revamped Box UI to show rates, price, name. Also fixed clipping. X
 
 Bug Fixes:
 + Fixed an error associated with really old legacy save files. X 
