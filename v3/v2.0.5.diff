@@ -9,6 +9,7 @@ Changes:
 + Revamped Box UI to show rates, price, name. Also fixed clipping.
 
 Bug Fixes:
++ Fixed an error associated with really old legacy save files. X 
 + Fixed a visual bug where cloned ore did not lose their effects after going through the Ore Sapper. X
 + Fixed a part not changing with your base color on the X-Bow model. X
 + Fixed consistency when referring to crystals throughout UI (some UI called it uC, others called it 'c', others called it 'C') X
