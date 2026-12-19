@@ -16,20 +16,21 @@ Discord Changes:
 + Added tags for base-layouts (P2W, F2P, legacy, shop items, crystal items) X
 
 Changes:
-+ Added a brand new item called the Plasma Overdrive, which takes your last upgrade and applies it again, twice.
++ Added a brand new craftable item called the Plasma Overdrive, which takes your last upgrade and applies it again, twice. X
 + Added Ore Limit on HUD.
-+ Index is now out! Complete it to unlock rewards, like crystals, and chat tags!
 + Added a new setting to show other item hitboxes when placing items. X
 + Conveyor beams are always on when placing now. X
 + Added a toggle in settings to stop droppers from dropping ore. This setting does not save, so rejoining will turn your droppers back on. X
 
 Bug Fixes:
 + Money Moves badge now awards the badge. X
++ Fixed weird wording in Periastron's Throne upgrader. X
 + Ores no longer explode after they've started being processed. X
 + Fixed new setting 'Open inventory when moving items toggle' not working. X
 + You can now sit in every chair that you previous could (Periastron's Throne, decoration items, etc)
 + Fixed version at bottom of screen to now show correct verison (2.1.1) X
 
 Later:
++ Index is now out! Complete it to unlock rewards, like crystals, and chat tags!
 + Challenges! Complete challenges for unique items and to fill out your index!
 + For the next month, every 3 hours, Crystal Santa will fly across the map, dropping Crystal Crates for everybody! There will be a countdown near the center of the map.
