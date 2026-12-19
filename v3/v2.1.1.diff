@@ -29,6 +29,7 @@ Bug Fixes:
 + Fixed new setting 'Open inventory when moving items toggle' not working. X
 + You can now sit in every chair that you previous could (Periastron's Throne, decoration items, etc) X
 + Fixed version at bottom of screen to now show correct verison (2.1.1) X
++ Crystal price no longer shows in layouts if you own every crystal item. X
 
 Later:
 + Index is now out! Complete it to unlock rewards, like crystals, and chat tags!
