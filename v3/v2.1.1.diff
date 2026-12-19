@@ -15,14 +15,14 @@ Changes:
 + Added Ore Limit on HUD.
 + Index is now out! Complete it to unlock rewards, like crystals, and chat tags!
 + Challenges! Complete challenges for unique items and to fill out your index!
-+ Added a new setting to show other item hitboxes when placing items.
++ Added a new setting to show other item hitboxes when placing items. X
 + Conveyor beams are always on when placing now. X
-+ Added a toggle in settings to stop droppers from dropping ore. This setting does not save, so rejoining will turn your droppers back on.
++ Added a toggle in settings to stop droppers from dropping ore. This setting does not save, so rejoining will turn your droppers back on. X
 
 Bug Fixes:
-+ Money Moves badge now awards the badge.
++ Money Moves badge now awards the badge. X
 + Ores no longer explode after they've started being processed.
-+ Fixed new setting 'Open inventory when moving items toggle' not working.
++ Fixed new setting 'Open inventory when moving items toggle' not working. X
 + You can now sit in every chair that you previous could (Periastron's Throne, decoration items, etc)
 + Fixed version at bottom of screen to now show correct verison (2.1.1) X
 
