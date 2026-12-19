@@ -7,6 +7,8 @@ Balance Changes:
 + Added the Golden effect on Emperor Dropper ore. X
 + Prismakunzite now spawns with Rainbow effect. X 
 + Electric Overdrive tier increased from Tier II -> Tier III X
++ Changed Electric Overdrive's ability to takes your last upgrade and applies it again. X
+- Electric Overdrive no longer has a multiply upgrade. X
 - Emperor Dropper ore value decreased from 1M -> 350K. X
 - Recyclable Refiner no longer removes effects and no longer adds a bonus multiplier per effect. X
 
@@ -14,6 +16,7 @@ Discord Changes:
 + Added tags for base-layouts (P2W, F2P, legacy, shop items, crystal items) X
 
 Changes:
++ Added a brand new item called the Plasma Overdrive, which takes your last upgrade and applies it again, twice.
 + Added Ore Limit on HUD.
 + Index is now out! Complete it to unlock rewards, like crystals, and chat tags!
 + Added a new setting to show other item hitboxes when placing items. X
