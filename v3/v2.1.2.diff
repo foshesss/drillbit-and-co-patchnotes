@@ -10,6 +10,7 @@ Changes:
 
 Bug Fixes:
 + Selection box now appears over other player's items. oops  x
++ Added another fix for conveyors. Still janky, but I think prevents ore getting stuck. The issue is a roblox physics issue, it's very difficult to diagnose/fix. x
 
 Later:
 + Challenges! Complete challenges for unique items and to fill out your index!
