@@ -15,7 +15,6 @@ Discord Changes:
 Changes:
 + Added Ore Limit on HUD.
 + Index is now out! Complete it to unlock rewards, like crystals, and chat tags!
-+ Challenges! Complete challenges for unique items and to fill out your index!
 + Added a new setting to show other item hitboxes when placing items. X
 + Conveyor beams are always on when placing now. X
 + Added a toggle in settings to stop droppers from dropping ore. This setting does not save, so rejoining will turn your droppers back on. X
@@ -28,4 +27,5 @@ Bug Fixes:
 + Fixed version at bottom of screen to now show correct verison (2.1.1) X
 
 Later:
++ Challenges! Complete challenges for unique items and to fill out your index!
 + For the next month, every 3 hours, Crystal Santa will fly across the map, dropping Crystal Crates for everybody! There will be a countdown near the center of the map.
