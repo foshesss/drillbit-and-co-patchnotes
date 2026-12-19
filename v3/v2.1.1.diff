@@ -1,35 +1,35 @@
 v2.1.1 - bug fixes and balancing
 
 Balance Changes:
-+ Added a new plot size upgrade that costs 10Oc. X
-+ Futuristic Furnace process multiplier increased from 8x -> 10x X
-+ Galactic Furnace process multiplier increased from 10x -> 14x X
-+ Added the Golden effect on Emperor Dropper ore. X
-+ Prismakunzite now spawns with Rainbow effect. X 
-+ Electric Overdrive tier increased from Tier II -> Tier III X
-+ Changed Electric Overdrive's ability to takes your last upgrade and applies it again. X
-- Electric Overdrive no longer has a multiply upgrade. X
-- Emperor Dropper ore value decreased from 1M -> 350K. X
-- Recyclable Refiner no longer removes effects and no longer adds a bonus multiplier per effect. X
++ Added a new plot size upgrade that costs 10Oc.
++ Futuristic Furnace process multiplier increased from 8x -> 10x
++ Galactic Furnace process multiplier increased from 10x -> 14x
++ Added the Golden effect on Emperor Dropper ore.
++ Prismakunzite now spawns with Rainbow effect.
++ Electric Overdrive tier increased from Tier II -> Tier III
++ Changed Electric Overdrive's ability to takes your last upgrade and applies it again.
+- Electric Overdrive no longer has a multiply upgrade.
+- Emperor Dropper ore value decreased from 1M -> 350K.
+- Recyclable Refiner no longer removes effects and no longer adds a bonus multiplier per effect.
 
 Discord Changes:
-+ Added tags for base-layouts (P2W, F2P, legacy, shop items, crystal items) X
++ Added tags for base-layouts (P2W, F2P, legacy, shop items, crystal items)
 
 Changes:
-+ Added a brand new craftable item called the Plasma Overdrive, which takes your last upgrade and applies it again, twice. X
++ Added a brand new craftable item called the Plasma Overdrive, which takes your last upgrade and applies it again, twice.
 + Added Ore Limit on HUD.
-+ Added a new setting to show other item hitboxes when placing items. X
-+ Conveyor beams are always on when placing now. X
-+ Added a toggle in settings to stop droppers from dropping ore. This setting does not save, so rejoining will turn your droppers back on. X
++ Added a new setting to show other item hitboxes when placing items.
++ Conveyor beams are always on when placing now.
++ Added a toggle in settings to stop droppers from dropping ore. This setting does not save, so rejoining will turn your droppers back on.
 
 Bug Fixes:
-+ Money Moves badge now awards the badge. X
-+ Fixed weird wording in Periastron's Throne upgrader. X
-+ Ores no longer explode after they've started being processed. X
-+ Fixed new setting 'Open inventory when moving items toggle' not working. X
-+ You can now sit in every chair that you previous could (Periastron's Throne, decoration items, etc) X
-+ Fixed version at bottom of screen to now show correct verison (2.1.1) X
-+ Crystal price no longer shows in layouts if you own every crystal item. X
++ Money Moves badge now awards the badge.
++ Fixed weird wording in Periastron's Throne upgrader.
++ Ores no longer explode after they've started being processed.
++ Fixed new setting 'Open inventory when moving items toggle' not working.
++ You can now sit in every chair that you previous could (Periastron's Throne, decoration items, etc)
++ Fixed version at bottom of screen to now show correct verison (2.1.1)
++ Crystal price no longer shows in layouts if you own every crystal item.
 
 Later:
 + Index is now out! Complete it to unlock rewards, like crystals, and chat tags!
