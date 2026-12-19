@@ -10,6 +10,7 @@ Changes:
 + Challenges! Complete challenges for unique items and to fill out your index!
 
 Bug Fixes:
++ Money Moves badge now awards the badge.
 + Fixed new setting 'Open inventory when moving items toggle' not working.
 + You can now sit in every chair that you previous could (Periastron's Throne, decoration items, etc)
 + Fixed version at bottom of screen to now show correct verison (2.1.1)
