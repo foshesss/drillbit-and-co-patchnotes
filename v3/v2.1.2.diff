@@ -3,7 +3,8 @@ v2.1.2 - bug fixes + balance changes
 Balance Changes:
 + Hoarded Treasure now gives the Golden effect.
 - Plasma Turbine nerfed from 25x -> 15x
-- Recyclable Refiner nerfed from  25x -> 12x regular, 15x -> 6x cloned
+- Recyclable Refiner nerfed from  25x -> 6x regular, 15x -> 10x cloned
+- Renewable Refiner (rebirth) nerfed from 2.5x -> 5x cloned ore, 5x -> 2.5x normal ore
 
 Changes:
 + Added a new craftable item called 'Necrotite Breath'
