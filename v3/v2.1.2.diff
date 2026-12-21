@@ -4,15 +4,18 @@ Balance Changes:
 + Hoarded Treasure now gives the Golden effect. x
 
 Changes:
++ Added a new craftable item called 'Necrotite Breath' x
 - Cupcake-inator is no longer awarded to every player. x
-+ Index is now out! Complete it to unlock rewards, like crystals, and chat tags!
-+ Added a new setting section for changing your chat tags. New tags include: [SUBMITTER] (for submitters), [PRO] (for leaderboard players), [MVP], and [Alpha]
 
 Bug Fixes:
 + Selection box now appears over other player's items. oops  x
 + Added another fix for conveyors. Still janky, but I think prevents ore getting stuck. The issue is a roblox physics issue, it's very difficult to diagnose/fix. x
-+ Shop counter ticks down now :p
++ Shop counter ticks down now :p x
 
 Later:
+Changes:
++ Index is now out! Complete it to unlock rewards, like crystals, and chat tags!
++ Added a new setting section for changing your chat tags. New tags include: [SUBMITTER] (for submitters), [PRO] (for leaderboard players), [MVP], and [Alpha]
+
 + Challenges! Complete challenges for unique items and to fill out your index!
 + For the next month, every 3 hours, Crystal Santa will fly across the map, dropping Crystal Crates for everybody! There will be a countdown near the center of the map.
