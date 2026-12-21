@@ -1,18 +1,18 @@
-v2.1.2 - index
+v2.1.2 - bug fixes + balance changes
 
 Balance Changes:
-+ Hoarded Treasure now gives the Golden effect. x
-- Plasma Turbine nerfed from 25x -> 15x x
-- Recyclable Refiner nerfed from  25x -> 12x regular, 15x -> 6x cloned x
++ Hoarded Treasure now gives the Golden effect.
+- Plasma Turbine nerfed from 25x -> 15x
+- Recyclable Refiner nerfed from  25x -> 12x regular, 15x -> 6x cloned
 
 Changes:
-+ Added a new craftable item called 'Necrotite Breath' x
-- Cupcake-inator is no longer awarded to every player. x
++ Added a new craftable item called 'Necrotite Breath'
+- Cupcake-inator is no longer awarded to every player.
 
 Bug Fixes:
-+ Selection box now appears over other player's items. oops  x
-+ Added another fix for conveyors. Still janky, but I think prevents ore getting stuck. The issue is a roblox physics issue, it's very difficult to diagnose/fix. x
-+ Shop counter ticks down now :p x
++ Selection box now appears over other player's items. oops 
++ Added another fix for conveyors. Still janky, but I think prevents ore getting stuck. The issue is a roblox physics issue, it's very difficult to diagnose/fix.
++ Shop counter ticks down now :p
 
 Later:
 Changes:
