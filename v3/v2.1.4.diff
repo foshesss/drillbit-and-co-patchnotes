@@ -7,6 +7,7 @@ Changes:
 + Added two new crafting recipes
 + Added a brand new rebirth item, the 'Azure Monolith' for Life 400+
 + Added a new settings page for selecting a chat tag (default=index tier)
++ Added more transparency for stats. Available in 'advanced stats' toggle in the settings.
 
 Bug fixes:
 + aux is now credited for all of his items in the game. x
