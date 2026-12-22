@@ -9,5 +9,9 @@ Changes:
 + Added a new settings page for selecting a chat tag (default=index tier)
 + Added more transparency for stats. Available in 'advanced stats' toggle in the settings.
 
+QoL Changes:
++ Added a keybind for toggling droppers, unbound by default. X
++ Crates on the ground now despawn at 0 instead of 1. X
+
 Bug fixes:
 + aux is now credited for all of his items in the game. x
