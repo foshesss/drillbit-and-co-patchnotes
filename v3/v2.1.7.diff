@@ -1,0 +1,12 @@
+v2.1.7 - balance changes + chat tag fix
+
+Balance Changes:
+- Mystical Falls max upgrade count nerfed from 3 -> 1
++ Mystical Falls now has a base 2.5x multiplier
++ Mystical Falls now has a 15% chance to give sparkles.
+
+- Enchanted Falls max upgrade count nerfed from 3 -> 1
++ Enchanted Falls now has a base 4x multiplier.
++ Enchanted Falls now guarantees sparkles.
+
+Bug Fixes:
