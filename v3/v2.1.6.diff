@@ -1,0 +1,4 @@
+v2.1.6 - layout fix
+
+Bug Fixes:
++ Layouts are no longer blocked when an invalid item appears in the layout
