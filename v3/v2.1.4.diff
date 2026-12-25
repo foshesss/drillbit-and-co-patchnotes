@@ -18,9 +18,10 @@ QoL Changes:
 + Added a helpful tip under all upgraders with an upgrade cap and "infinite" upgrade range. X
 
 Bug fixes:
++ Dragon's Breath now destroys ore after 4 seconds. x
 + aux is now credited for all of his items in the game. x
 + Fixed the anti-idle teleport teleporting you to a server by yourself. x
-+ Fixed Wrapped Present orientation.
-+ Fixed Globe Dropper orientation.
-+ Fixed Arctic Odyssey orientation.
-+ Fixed Diamond Gate orientation.
++ Fixed Wrapped Present orientation. x
++ Fixed Globe Dropper orientation. x
++ Fixed Arctic Odyssey orientation. x
++ Fixed Diamond Gate orientation. x
