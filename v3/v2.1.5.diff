@@ -1,0 +1,8 @@
+v2.1.5 - hot fixes
+
+Bug Fixes:
++ Added an exit button to index on mobile.
++ Temporarily removed tier perks in the tier menu (perks still exist, you can see them in Settings -> Advanced Stats).
++ Added scaling to the rebirth rates menu.
++ Removed the chat tag in the playerlist, only appears in the chat now.
++ Fixed the Tri-Prism enhancer description.
