@@ -26,3 +26,4 @@ Bug fixes:
 + Fixed Arctic Odyssey orientation. x
 + Fixed Diamond Gate orientation. x
 + Proximity Prompt for reversible conveyor no longer appears when moving/placing the item. x
++ Updated Tiki Evaluator behavior so it's clearer how it works. X
