@@ -1,29 +1,29 @@
 v2.1.4 - index + rerolls
 
 Balance Changes:
-+ Made day 6 advent calendar much easier (removed place 10 most expensive items requirement). X
++ Made day 6 advent calendar much easier (removed place 10 most expensive items requirement), only need decillion to rebirth, not DD.
 
 Changes:
-+ Index added to the game! Unlock tiers that will give you passive boosts! X
-+ Rebirth Rerolls! Reroll a slot or every slot for crystals! x
-+ Added two new crafting recipes. X
-+ Added a brand new rebirth item, the 'Space Monolith' for Life 400+ X
++ Index added to the game! Unlock tiers that will give you passive boosts!
++ Rebirth Rerolls! Reroll a slot or every slot for crystals!
++ Added two new crafting recipes.
++ Added a brand new rebirth item, the 'Space Monolith' for Life 400+
 + Added a new settings page for selecting a chat tag (default=index tier)
-+ Added more transparency for stats. Available in 'advanced stats' toggle in the settings. X
-+ King ore is no longer upset, and the rebirth counter is gone. X
++ Added more transparency for stats. Available in 'advanced stats' toggle in the settings.
++ King ore is no longer upset, and the rebirth counter is gone.
 
 QoL Changes:
-+ Added a keybind for toggling droppers, unbound by default. X
-+ Crates on the ground now despawn at 0 instead of 1. X
-+ Added a helpful tip under all upgraders with an upgrade cap and "infinite" upgrade range. X
++ Added a keybind for toggling droppers, unbound by default.
++ Crates on the ground now despawn at 0 instead of 1.
++ Added a helpful tip under all upgraders with an upgrade cap and "infinite" upgrade range.
 
 Bug fixes:
-+ Dragon's Breath now destroys ore after 4 seconds. x
-+ aux is now credited for all of his items in the game. x
-+ Fixed the anti-idle teleport teleporting you to a server by yourself. x
-+ Fixed Wrapped Present orientation. x
-+ Fixed Globe Dropper orientation. x
-+ Fixed Arctic Odyssey orientation. x
-+ Fixed Diamond Gate orientation. x
-+ Proximity Prompt for reversible conveyor no longer appears when moving/placing the item. x
-+ Updated Tiki Evaluator behavior so it's clearer how it works. X
++ Dragon's Breath now destroys ore after 4 seconds.
++ aux is now credited for all of his items in the game.
++ Fixed the anti-idle teleport teleporting you to a server by yourself.
++ Fixed Wrapped Present orientation.
++ Fixed Globe Dropper orientation.
++ Fixed Arctic Odyssey orientation.
++ Fixed Diamond Gate orientation.
++ Proximity Prompt for reversible conveyor no longer appears when moving/placing the item.
++ Updated Tiki Evaluator behavior so it's clearer how it works.
