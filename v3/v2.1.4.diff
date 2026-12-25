@@ -1,5 +1,7 @@
 v2.1.4 - index + rerolls
 
+Balance Changes:
++ Made day 6 advent calendar much easier (removed place 10 most expensive items requirement). X
 
 Changes:
 + Index added to the game! Unlock tiers that will give you passive boosts! X
@@ -18,3 +20,7 @@ QoL Changes:
 Bug fixes:
 + aux is now credited for all of his items in the game. x
 + Fixed the anti-idle teleport teleporting you to a server by yourself. x
++ Fixed Wrapped Present orientation.
++ Fixed Globe Dropper orientation.
++ Fixed Arctic Odyssey orientation.
++ Fixed Diamond Gate orientation.
