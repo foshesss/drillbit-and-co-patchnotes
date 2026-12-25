@@ -25,3 +25,4 @@ Bug fixes:
 + Fixed Globe Dropper orientation. x
 + Fixed Arctic Odyssey orientation. x
 + Fixed Diamond Gate orientation. x
++ Proximity Prompt for reversible conveyor no longer appears when moving/placing the item. x
