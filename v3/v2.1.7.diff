@@ -11,6 +11,11 @@ Balance Changes:
 
 + Crimsonsteel Causeway conveyor speed increased from 12 studs/second -> 36 studs/second. x
 + Rebirth Cooldown decreased from 30s -> 15s. x
+- Space Monolith no longer upgrades ore that have been teleported.
++ Space Monolith no longer applies a random effect to ore.
+
++ Space Invasion no longer applies a randome effect to ore.
++ New Alien Invasion behavior: Alien Invasion still does 4x, however Alien Invasion now has a 20% chance to 'Abduct' an ore and process it's current value at 40x (visually it would be fun if it were shot up into the ship when abducted). When an ore gets 'Abducted', the next ore gets a boosted upgrade of 16x and gets sparkles
 
 Changes:
 + Day 6 and Day 7 of the advent calendar are now available for the rest of the year, until presents open on January 1st. x
