@@ -1,29 +1,31 @@
 v2.1.7 - balance changes + chat tag fix
 
 Balance Changes:
-- Mystical Falls max upgrade count nerfed from 3 -> 1 x
-+ Mystical Falls now has a base 2.5x multiplier x
-+ Mystical Falls now has a 15% chance to give sparkles x
+- Mystical Falls max upgrade count nerfed from 3 -> 1
++ Mystical Falls now has a base 2.5x multiplier
++ Mystical Falls now has a 15% chance to give sparkles
 
-- Enchanted Falls max upgrade count nerfed from 3 -> 1 x
-+ Enchanted Falls now has a base 4x multiplier x
-+ Enchanted Falls now guarantees sparkles x
+- Enchanted Falls max upgrade count nerfed from 3 -> 1
++ Enchanted Falls now has a base 4x multiplier
++ Enchanted Falls now guarantees sparkles
 
-+ Crimsonsteel Causeway conveyor speed increased from 12 studs/second -> 36 studs/second. x
-+ Rebirth Cooldown decreased from 30s -> 15s. x
++ Crimsonsteel Causeway conveyor speed increased from 12 studs/second -> 36 studs/second.
++ Rebirth Cooldown decreased from 30s -> 15s.
 - Space Monolith no longer upgrades ore that have been teleported.
 + Space Monolith no longer applies a random effect to ore.
 
 + Alien Invasion no longer applies a randome effect to ore.
-+ New Alien Invasion behavior: Alien Invasion still does 4x, however Alien Invasion now has a 20% chance to 'Abduct' an ore and process it's current value at 40x (visually it would be fun if it were shot up into the ship when abducted). When an ore gets 'Abducted', the next ore gets a boosted upgrade of 16x and gets sparkles
++ New Alien Invasion behavior: Alien Invasion still does 4x, however Alien Invasion now has a 20% chance to 'Abduct' an ore and
+process it's current value at 40x (visually it would be fun if it were shot up into the ship when abducted). When an ore gets
+'Abducted', the next ore gets a boosted upgrade of 16x and gets sparkles
 
 Changes:
-+ Day 6 and Day 7 of the advent calendar are now available for the rest of the year, until presents open on January 1st. x
-+ Added keybinds for all menu buttons on console. X
-+ Right/Left conveyor converters have been swapped (their models were incorrect). x
-+ Advent calendar now changes whenever a goal has been met (this is specifically for day 7 of the advent calendar to show progresss). x 
++ Day 6 and Day 7 of the advent calendar are now available for the rest of the year, until presents open on January 1st.
++ Added keybinds for all menu buttons on console.
++ Right/Left conveyor converters have been swapped (their models were incorrect).
++ Advent calendar now changes whenever a goal has been met (this is specifically for day 7 of the advent calendar to show progresss). 
 
 Bug Fixes:
-+ Fixed an issue where UI looked horrible with specific Roblox text size scaling. x 
-+ Plasmacrystal Dropper credits have been corrected x
-+ Chat tags now appear correctly in the chat, and the player list is colored properly. X
++ Fixed an issue where UI looked horrible with specific Roblox text size scaling. 
++ Plasmacrystal Dropper credits have been corrected
++ Chat tags now appear correctly in the chat, and the player list is colored properly.
