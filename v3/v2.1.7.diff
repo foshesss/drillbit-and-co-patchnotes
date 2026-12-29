@@ -16,6 +16,7 @@ Changes:
 + Day 6 and Day 7 of the advent calendar are now available for the rest of the year, until presents open on January 1st. x
 + Added keybinds for all menu buttons on console. X
 + Right/Left conveyor converters have been swapped (their models were incorrect). x
++ Advent calendar now changes whenever a goal has been met (this is specifically for day 7 of the advent calendar to show progresss). x 
 
 Bug Fixes:
 + Fixed an issue where UI looked horrible with specific Roblox text size scaling. x 
