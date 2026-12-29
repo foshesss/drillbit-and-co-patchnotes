@@ -10,12 +10,12 @@ Balance Changes:
 + Enchanted Falls now guarantees sparkles x
 
 + Crimsonsteel Causeway conveyor speed increased from 12 studs/second -> 36 studs/second. x
-
 + Rebirth Cooldown decreased from 30s -> 15s. x
 
 Changes:
 + Day 6 and Day 7 of the advent calendar are now available for the rest of the year, until presents open on January 1st. x
 + Added keybinds for all menu buttons on console. X
++ Right/Left conveyor converters have been swapped (their models were incorrect). x
 
 Bug Fixes:
 + Fixed an issue where UI looked horrible with specific Roblox text size scaling. x 
